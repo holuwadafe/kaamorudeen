@@ -27,7 +27,7 @@ const Projects = () => {
       image: "/placeholder.svg",
       tech: ["React", "TypeScript", "Zustand", "Socket.io", "Tailwind CSS"],
       github: "https://github.com",
-      demo: "https://shedasolution.com",
+      demo: "https://shedasolutions.com",
       featured: true
     },
     {
